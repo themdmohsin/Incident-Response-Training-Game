@@ -30,3 +30,6 @@ app/model.py trains a small softmax language model on the base sequences, then c
 
 The bundled Apriori miner comes from thili-ai/thilimarketbasket under the MIT license. Its bitset construction uses Python integers to keep the game dependency-free. See thilimarketbasket/LICENSE and https://github.com/thili-ai/thilimarketbasket.
 
+## Explore the implementation
+
+Start with the [application entry point](app/cli.py) to follow a request through the program. The automated examples cover [game](tests/test_game.py).
